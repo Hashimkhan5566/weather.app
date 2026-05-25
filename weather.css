@@ -1,4 +1,4 @@
-.MAIN{
+/* .MAIN{
    background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,1));
    min-height:340px;
    width:300px;
@@ -8,22 +8,27 @@
    /* display:flex; */
    /* justify-content: center; */
    /* align-items:center; */
-} 
-.give{
-    margin-top: 30px;
-    border-radius:20px;
-    height:30px;
-    width:200px;
+/* }  */
+/* .give{ */
+    /* margin-top: 30px; */
+    /* border-radius:20px; */
+    /* height:30px; */
+    /* width:200px; */
     
-    border: none;
-}
-.div1{
+    /* border: none; */
+/* } */
+/* .degree1{
+    display: flex;
+    justify-content:center;
+     align-items: center;
+} */
+/* .div1{
     display: flex;
     justify-content:center;
      align-items: center;
      
-}
-.search{
+} */
+/* .search{
    
   margin-top:30px;
    height:40px;
@@ -31,35 +36,144 @@
    width: 40px;
 
 
-}
-.icon{
+} */
+/* .icon{
     display:flex;
     justify-content: center;
     align-items: center;
-}
-.weather-icon{
+} */
+/* .weather-icon{
     height:100px;
     width:100px;
     margin-top: 12px;
     margin-left:20px;
 }
-.degree{
+/* .degree1{
     display:flex;
     justify-content:center;
     align-items: center;
-}
-.details{
-     display:flex;
-    justify-content:space-between;
+} */
+
+/* .degree{
+    display:flex;
+    justify-content:center;
     align-items: center;
-}
-.hum{
-    height:50px;
-    width:50px;
+} */
+/* .hum{
+    height:30px;
+    width:30px;
     margin-left:10px;
-}
-.wind{
-     height:50px;
-    width:50px;
+} */
+/* .wind{
+     height:30px;
+    width:30px;
     margin-left:70px;
+} */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#f2f2f2;
+}
+
+.MAIN{
+    background-image: linear-gradient(to right, #ff6a00, #ff0000);
+    max-height:400px;
+    width:320px;
+    border-radius:20px;
+    padding:20px;
+}
+
+.div1{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+.error{
+    display:none;
+    color:white;
+    text-align:center;
+    margin-top:20px;
+}
+
+.give{
+    height:40px;
+    width:220px;
+    border:none;
+    border-radius:20px;
+    padding-left:15px;
+    outline:none;
+}
+
+.search{
+    height:40px;
+    width:40px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.icon{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:20px;
+}
+
+.weather-icon{
+    height:100px;
+    width:100px;
+}
+
+.degree{
+    text-align:center;
+    color:white;
+    margin-top:10px;
+}
+
+.temp{
+    font-size:45px;
+}
+
+.city{
+    font-size:28px;
+    margin-top:5px;
+}
+
+.details{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:40px;
+    color:white;
+    padding:0 10px;
+}
+
+.col1,
+.col2{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.hum,
+.wind-img{
+    height:35px;
+    width:35px;
+}
+
+.per,
+.wind{
+    font-size:18px;
+}
+.degree1{
+    display:none;
 }
